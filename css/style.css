@@ -79,8 +79,9 @@ main > section {
    ========================================================== */
 
 /* R1: Reset and page edges */
-
-::before, ::after{
+*,
+*::before, 
+*::after{
   box-sizing: border-box;
 }
 
@@ -159,12 +160,30 @@ body {
 
 /* F1: Header layout */
 
+.site-header {
+  display: flex;
+  padding: 16px 24px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 200px;
+}
 
 /* F2: Nav links */
 
+.main-nav{
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
 
 /* F3: Card row */
 
+.card-row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: stretch;
+}
 
 /* ==========================================================
    PART 3: GRID
