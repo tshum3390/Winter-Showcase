@@ -47,10 +47,7 @@ main > section {
 
 
 
-.tile {
-  background-color: #FFFFFF;
-  border: 2px solid #1F3864;
-}
+
 
 .tile img {
   display: block;
@@ -191,13 +188,25 @@ body {
 
 /* G1: Gallery grid */
 
+.gallery-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.tile {
+  background-color: #FFFFFF;
+  border: 2px solid #1F3864;
+  margin: 0px;
+}
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
    ========================================================== */
 
 /* S1: Responsive gallery */
-
+/* when I did that it made it so shrinking the browser pushed the columns closer and growing it made them spread out more. */
 
 /* S2: Growing cards */
+/* when I did this it made it so the cards would warp with the window so it stayed visible no matter what. A fixed width would  have just disappeared. */
 
